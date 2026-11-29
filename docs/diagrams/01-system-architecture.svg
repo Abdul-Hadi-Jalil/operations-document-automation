@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="752" viewBox="0 0 1600 752" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker>
+<marker id="ahd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#94A3B8"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.10"/></filter>
+</defs>
+<rect width="1600" height="752" fill="#FFFFFF"/>
+<rect width="1600" height="6" fill="#0F172A"/>
+<text x="48" y="62" font-size="30" font-weight="700" fill="#0F172A">Operations Document Automation — Architecture</text>
+<text x="48" y="96" font-size="17" fill="#475569">Three source adapters (ticketing API, Google Drive, staff-planning portal) feed one normalised operational dataset.</text>
+<rect x="56" y="150" width="360" height="508" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="236" y="180" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B" text-anchor="middle">SOURCES</text>
+<rect x="432" y="150" width="360" height="508" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="612" y="180" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B" text-anchor="middle">ADAPTERS</text>
+<rect x="808" y="150" width="360" height="508" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="988" y="180" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B" text-anchor="middle">NORMALISE</text>
+<rect x="1184" y="150" width="360" height="508" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+<text x="1364" y="180" font-size="13" font-weight="700" letter-spacing="1.5" fill="#64748B" text-anchor="middle">OUTPUTS</text>
+<path d="M361,258 C418,258 430,258 487,258" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M361,370 C418,370 430,370 487,370" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M361,482 C418,482 430,482 487,482" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M737,258 C794,258 806,346 863,346" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M737,346 C794,346 806,394 863,394" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M737,394 C794,394 806,458 863,458" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M737,482 C794,482 806,506 863,506" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M612,556 L612,520" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+<path d="M1113,346 C1170,346 1182,258 1239,258" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M1113,370 C1170,370 1182,346 1239,346" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M1113,394 C1170,394 1182,482 1239,482" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<path d="M1113,482 C1170,482 1182,394 1239,394" fill="none" stroke="#64748B" stroke-width="2"  marker-end="url(#ah)"/>
+<g filter="url(#sh)"><rect x="111" y="220" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/></g>
+<rect x="111" y="220" width="8" height="76" rx="4" fill="#2563EB"/>
+<text x="137" y="254" font-size="16" font-weight="650" fill="#0F172A">Work-management API</text>
+<text x="137" y="276" font-size="13" fill="#2563EB">Tickets · statuses</text>
+<g filter="url(#sh)"><rect x="111" y="332" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/></g>
+<rect x="111" y="332" width="8" height="76" rx="4" fill="#2563EB"/>
+<text x="137" y="366" font-size="16" font-weight="650" fill="#0F172A">Google Drive</text>
+<text x="137" y="388" font-size="13" fill="#2563EB">Nested plan folders</text>
+<g filter="url(#sh)"><rect x="111" y="444" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/></g>
+<rect x="111" y="444" width="8" height="76" rx="4" fill="#2563EB"/>
+<text x="137" y="478" font-size="16" font-weight="650" fill="#0F172A">Staff-planning portal</text>
+<text x="137" y="500" font-size="13" fill="#2563EB">Web exports</text>
+<g filter="url(#sh)"><rect x="487" y="220" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.35"/></g>
+<rect x="487" y="220" width="8" height="76" rx="4" fill="#7C3AED"/>
+<text x="513" y="254" font-size="16" font-weight="650" fill="#0F172A">Ticket adapter</text>
+<text x="513" y="276" font-size="13" fill="#7C3AED">REST · JQL queries</text>
+<g filter="url(#sh)"><rect x="487" y="332" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.35"/></g>
+<rect x="487" y="332" width="8" height="76" rx="4" fill="#7C3AED"/>
+<text x="513" y="366" font-size="16" font-weight="650" fill="#0F172A">Drive adapter</text>
+<text x="513" y="388" font-size="13" fill="#7C3AED">OAuth 2.0 · traversal</text>
+<g filter="url(#sh)"><rect x="487" y="444" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-opacity="0.35"/></g>
+<rect x="487" y="444" width="8" height="76" rx="4" fill="#7C3AED"/>
+<text x="513" y="478" font-size="16" font-weight="650" fill="#0F172A">Portal adapter</text>
+<text x="513" y="500" font-size="13" fill="#7C3AED">Selenium export</text>
+<g filter="url(#sh)"><rect x="487" y="556" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#475569" stroke-opacity="0.35"/></g>
+<rect x="487" y="556" width="8" height="76" rx="4" fill="#475569"/>
+<text x="513" y="590" font-size="16" font-weight="650" fill="#0F172A">Env configuration</text>
+<text x="513" y="612" font-size="13" fill="#475569">Tokens kept out of code</text>
+<g filter="url(#sh)"><rect x="863" y="332" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-opacity="0.35"/></g>
+<rect x="863" y="332" width="8" height="76" rx="4" fill="#0891B2"/>
+<g transform="translate(1079,346)" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.6"><path d="M0,4 v14 a10,4 0 0 0 20,0 v-14"/><ellipse cx="10" cy="4" rx="10" ry="4"/></g>
+<text x="889" y="366" font-size="16" font-weight="650" fill="#0F172A">Normalised records</text>
+<text x="889" y="388" font-size="13" fill="#0891B2">Common schema</text>
+<g filter="url(#sh)"><rect x="863" y="444" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-opacity="0.35"/></g>
+<rect x="863" y="444" width="8" height="76" rx="4" fill="#0891B2"/>
+<text x="889" y="478" font-size="16" font-weight="650" fill="#0F172A">File inventory</text>
+<text x="889" y="500" font-size="13" fill="#0891B2">Matched documents</text>
+<g filter="url(#sh)"><rect x="1239" y="220" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.35"/></g>
+<rect x="1239" y="220" width="8" height="76" rx="4" fill="#059669"/>
+<text x="1265" y="254" font-size="16" font-weight="650" fill="#0F172A">Staff plans</text>
+<text x="1265" y="276" font-size="13" fill="#059669">Automated assembly</text>
+<g filter="url(#sh)"><rect x="1239" y="332" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.35"/></g>
+<rect x="1239" y="332" width="8" height="76" rx="4" fill="#059669"/>
+<text x="1265" y="366" font-size="16" font-weight="650" fill="#0F172A">Plan / map reports</text>
+<text x="1265" y="388" font-size="13" fill="#059669">Ops planning</text>
+<g filter="url(#sh)"><rect x="1239" y="444" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#059669" stroke-opacity="0.35"/></g>
+<rect x="1239" y="444" width="8" height="76" rx="4" fill="#059669"/>
+<text x="1265" y="478" font-size="16" font-weight="650" fill="#0F172A">Status tracking</text>
+<text x="1265" y="500" font-size="13" fill="#059669">Ticket summaries</text>
+<rect x="48" y="689" width="14" height="14" rx="4" fill="#2563EB"/>
+<text x="70" y="701" font-size="13" fill="#475569">Source / input</text>
+<rect x="203.60000000000002" y="689" width="14" height="14" rx="4" fill="#7C3AED"/>
+<text x="225.60000000000002" y="701" font-size="13" fill="#475569">Processing</text>
+<rect x="329.6" y="689" width="14" height="14" rx="4" fill="#475569"/>
+<text x="351.6" y="701" font-size="13" fill="#475569">Security & ops</text>
+<rect x="485.20000000000005" y="689" width="14" height="14" rx="4" fill="#0891B2"/>
+<text x="507.20000000000005" y="701" font-size="13" fill="#475569">Storage</text>
+<rect x="589.0" y="689" width="14" height="14" rx="4" fill="#059669"/>
+<text x="611.0" y="701" font-size="13" fill="#475569">Delivery</text>
+<line x1="48" y1="721" x2="78" y2="721" stroke="#64748B" stroke-width="2"/>
+<text x="86" y="725" font-size="13" fill="#475569">Data / control flow</text>
+<line x1="248" y1="721" x2="278" y2="721" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="286" y="725" font-size="13" fill="#475569">Monitoring / optional path</text>
+<text x="1552" y="725" font-size="13" fill="#94A3B8" text-anchor="end">Abdul Hadi Jalil · Data &amp; AI Engineer</text>
+</svg>

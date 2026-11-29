@@ -19,6 +19,24 @@ flowchart LR
     O --> R[Planning and reporting workflow]
 ```
 
+## Architecture diagrams
+
+### System architecture
+
+![System architecture](docs/diagrams/01-system-architecture.svg)
+
+<sub>High-resolution PNG: [docs/diagrams/01-system-architecture.png](docs/diagrams/01-system-architecture.png)</sub>
+
+## Code samples
+
+The [`src/`](src) folder contains **sanitized excerpts** of the production code: core framework modules only. Client names are replaced with generic placeholders (`ClientA`, `Company`, `Product`), and credentials, endpoints, identifiers, client configurations and data are removed. The full source is kept in a private repository under the client agreement.
+
+```text
+src/jira_explore.py
+src/plan_map_automation.py
+src/staff_plans_automation.py
+```
+
 ## Technology
 
 Python · REST APIs · Google Drive API · OAuth 2.0 · Selenium · requests · Environment-based configuration
